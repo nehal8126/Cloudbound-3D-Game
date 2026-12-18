@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#8dd9f3" />
+    <title>Cloudbound — A Tiny Adventure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="game"></div><div class="vignette"></div>
+    <header class="hud">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>CLOUDBOUND</strong><small>TWENTY-LEVEL ADVENTURE</small></div></div>
+      <div class="level-card"><strong id="level-label">LEVEL 01 / 20</strong><span id="level-name">Meadow Islands</span><div class="progress-track"><i id="level-progress"></i></div></div>
+      <div class="score-card"><span class="coin-icon">●</span><span id="score">0</span><span class="score-label">coins</span></div>
+      <button class="level-menu-button" id="level-menu" aria-label="Open level selection">Levels</button>
+      <button class="sound-button" id="reset" aria-label="Restart current level" title="Restart current level">↻</button>
+    </header>
+    <section class="welcome" id="welcome">
+      <div class="eyebrow"><span></span> FIVE WORLDS · TWENTY LEVELS</div>
+      <h1>Up among<br>the <em>clouds.</em></h1>
+      <p>Explore five changing worlds, unlock twenty courses, and face the final Volcano guardian.</p>
+      <button class="start-button" id="start">Choose a level <span>→</span></button>
+      <div class="controls-hint"><kbd>W A S D</kbd><span>or</span><kbd>← ↑ ↓ →</kbd><i>move</i><kbd>SPACE</kbd><i>jump</i></div>
+    </section>
+    <div class="objective" id="objective"><span>✦</span> Cross the sky trail · light every checkpoint</div>
+    <div class="toast" id="toast"></div>
+    <div class="selection-screen" id="level-select" aria-hidden="true">
+      <div class="selection-card">
+        <button class="selection-close" id="close-levels" aria-label="Close level selection">×</button>
+        <div class="eyebrow"><span></span> YOUR ADVENTURE</div>
+        <h2>Choose a level</h2>
+        <p class="selection-intro">Complete a course to unlock the next one.</p>
+        <div class="world-list" id="world-list"></div>
+      </div>
+    </div>
+    <div class="mobile-controls" aria-label="Touch controls">
+      <div class="dpad"><button data-key="ArrowUp" aria-label="Move forward">▲</button><div><button data-key="ArrowLeft" aria-label="Move left">◀</button><button data-key="ArrowDown" aria-label="Move backward">▼</button><button data-key="ArrowRight" aria-label="Move right">▶</button></div></div>
+      <button class="jump-button" data-key="Space" aria-label="Jump"><span>↑</span><small>JUMP</small></button>
+    </div>
+    <div class="win-screen" id="win"><div class="win-card"><div class="win-sparkle">✦</div><div class="eyebrow" id="win-eyebrow">LEVEL COMPLETE</div><h2 id="win-title">Level complete!</h2><p id="win-copy">A new sky world is waiting.</p><button class="start-button" id="next-level">Next level <span>→</span></button></div></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
